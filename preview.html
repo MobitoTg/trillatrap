@@ -272,13 +272,14 @@ svg[fill="none"] circle[fill="currentColor"]{fill:currentColor !important}
 .tt-video-hero{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden}
 .tt-video-hero video{display:block;width:100%;height:100%;object-fit:cover}
 .tt-video-hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.45),rgba(0,0,0,0) 35%)}
-.tt-sound{position:absolute;z-index:6;top:12px;right:12px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 12px;border:0;border-radius:22px;background:rgba(0,0,0,.6);color:#fff;font:600 15px/1 Figtree,sans-serif;cursor:pointer}
+.tt-sound{position:absolute;z-index:6;top:12px;right:12px;display:flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;cursor:pointer}
+.tt-sound .tt-sound-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .tt-sound:hover,.tt-sound:focus-visible{background:rgba(0,0,0,.8)}
 .tt-sound:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.tt-sound svg{width:22px;height:22px;fill:currentColor}
+.tt-sound svg{width:22px;height:22px;fill:currentColor;overflow:visible}
 .tt-sound .tt-ico-off,.tt-sound.is-muted .tt-ico-on{display:none}
 .tt-sound.is-muted .tt-ico-off{display:block}
-@media (max-width:640px){.tt-sound{top:8px;right:8px;font-size:14px}.home-hero-content{padding-bottom:16px}}
+@media (max-width:640px){.tt-sound{top:8px;right:8px}.home-hero-content{padding-bottom:16px}}
 .tt-video-hero~.home-hero-content{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;pointer-events:none}
 .tt-video-hero~.home-hero-content a{pointer-events:auto}
 </style></head>
@@ -487,7 +488,7 @@ svg[fill="none"] circle[fill="currentColor"]{fill:currentColor !important}
         </video>
         <button type="button" class="tt-sound" id="tt-sound" aria-pressed="true" aria-label="Turn sound off">
           <svg class="tt-ico-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <svg class="tt-ico-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 9.5l5 5M21.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="tt-ico-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 3l18 18" stroke="#000" stroke-width="4.5" stroke-linecap="round"/><path d="M3 3l18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
           <span class="tt-sound-label">Sound on</span>
         </button>
       </div>
